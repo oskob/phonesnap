@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>PhoneSnap</string>
+<key>CFBundleDisplayName</key><string>PhoneSnap</string>
+<key>CFBundleIdentifier</key><string>se.phonesnap.app</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleExecutable</key><string>PhoneSnap</string>
+<key>CFBundleIconFile</key><string>PhoneSnap</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSCameraUseContinuityCameraDeviceType</key><true/>
+<key>NSCameraUsageDescription</key><string>PhoneSnap använder kameran för att ta bilder och spela in video från din iPhone eller Mac.</string>
+<key>NSScreenCaptureUsageDescription</key><string>PhoneSnap spelar in det skärmområde du väljer, med systemljud om du aktiverar det.</string>
+<key>NSMicrophoneUsageDescription</key><string>PhoneSnap använder mikrofonen när du väljer att spela in video med ljud.</string>
+</dict></plist>
